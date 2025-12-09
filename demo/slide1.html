@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>変換テスト - サンプルプレゼンテーション - スライド1</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Yu Gothic', '游ゴシック', 'Noto Sans JP', 'Hiragino Kaku Gothic ProN', 'Meiryo', sans-serif;
+            background-color: #f0f0f0;
+            padding: 20px;
+        }
+        .slide-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        .slide {
+            position: relative;
+            width: 33.87cm;
+            height: 19.05cm;
+            background: white;
+            margin: 0 auto;
+            overflow: hidden;
+        }
+        .shape {
+            position: absolute;
+            box-sizing: border-box;
+        }
+        .shape-text {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            box-sizing: border-box;
+            overflow: hidden;
+            word-wrap: break-word;
+        }
+        /* アニメーション用の非表示クラス */
+        .hidden {
+            display: none !important;
+        }
+        /* クリック可能要素のスタイル */
+        .clickable {
+            cursor: pointer;
+            transition: opacity 0.2s;
+        }
+        .clickable:hover {
+            opacity: 0.8;
+        }
+        /* スライドインアニメーション */
+        @keyframes slideInFromRight {
+            0% {
+                opacity: 0;
+                transform: translateX(100px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        .slide-in {
+            animation: slideInFromRight 0.6s ease-out forwards;
+        }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <div class="slide">
+
+            <!-- p1_i2 -->
+            <div id="p1_i2" class="shape" style="left: 0.0000cm; top: 0.0000cm; width: 33.8658cm; height: 19.0500cm; z-index: 1; background-color: rgba(244, 244, 244, 1); border: none; border-radius: 0;">
+                
+            </div>
+
+            <!-- p1_i3 -->
+            <div id="p1_i3" class="shape" style="left: 0.0000cm; top: 0.0000cm; width: 33.8658cm; height: 19.0500cm; z-index: 2; background-color: rgba(255, 255, 255, 1); border: none; border-radius: 0;">
+                
+            </div>
+
+            <!-- p1_i4 -->
+            <div id="p1_i4" class="shape" style="left: 0.0000cm; top: 0.0000cm; width: 0.4242cm; height: 19.0500cm; z-index: 3; background-color: rgba(26, 115, 231, 1); border: none; border-radius: 0;">
+                
+            </div>
+
+            <!-- p1_i5 -->
+            <div id="p1_i5" class="shape" style="left: 2.0117cm; top: 0.5444cm; width: 19.5922cm; height: 1.8542cm; z-index: 4; background-color: transparent; border: none; border-radius: 0;">
+                <div class="shape-text" style="font-family: 'Noto Sans JP', 'Yu Gothic', '游ゴシック', sans-serif; font-size: 32pt; color: rgb(26, 115, 231); font-weight: 700; font-style: normal; text-align: left; justify-content: center; align-items: flex-start; flex-direction: column;">
+                テキストの自動再生アニメーション
+            </div>
+            </div>
+
+            <!-- p1_i6 -->
+            <div id="p1_i6" class="shape" style="left: 2.0117cm; top: 4.4811cm; width: 1.2700cm; height: 1.2700cm; z-index: 5; background-color: rgba(26, 115, 231, 1); border: none; border-radius: 50%;">
+                
+            </div>
+
+            <!-- p1_i9 -->
+            <div id="p1_i9" class="shape" style="left: 2.4587cm; top: 4.6386cm; width: 0.8738cm; height: 0.9525cm; z-index: 6; background-color: transparent; border: none; border-radius: 0;">
+                <div class="shape-text" style="font-family: 'Noto Sans JP', 'Yu Gothic', '游ゴシック', sans-serif; font-size: 18pt; color: rgb(255, 255, 255); font-weight: 700; font-style: normal; text-align: left; justify-content: center; align-items: flex-start; flex-direction: column;">
+                1
+            </div>
+            </div>
+
+            <!-- p1_i12 -->
+            <div id="p1_i12" class="shape" style="left: 3.9167cm; top: 4.5065cm; width: 21.3373cm; height: 1.2192cm; z-index: 7; background-color: transparent; border: none; border-radius: 0;">
+                <div class="shape-text" style="font-family: 'Noto Sans JP', 'Yu Gothic', '游ゴシック', sans-serif; font-size: 24pt; color: rgb(51, 51, 51); font-weight: normal; font-style: normal; text-align: left; justify-content: center; align-items: flex-start; flex-direction: column;">
+                テキストの自動再生アニメーション
+            </div>
+            </div>
+
+            <!-- p1_i7 -->
+            <div id="p1_i7" class="shape" style="left: 2.0117cm; top: 7.3378cm; width: 1.2700cm; height: 1.2700cm; z-index: 8; background-color: rgba(26, 115, 231, 1); border: none; border-radius: 50%;">
+                
+            </div>
+
+            <!-- p1_i10 -->
+            <div id="p1_i10" class="shape" style="left: 2.4587cm; top: 7.4978cm; width: 0.8738cm; height: 0.9525cm; z-index: 9; background-color: transparent; border: none; border-radius: 0;">
+                <div class="shape-text" style="font-family: 'Noto Sans JP', 'Yu Gothic', '游ゴシック', sans-serif; font-size: 18pt; color: rgb(255, 255, 255); font-weight: 700; font-style: normal; text-align: left; justify-content: center; align-items: flex-start; flex-direction: column;">
+                2
+            </div>
+            </div>
+
+            <!-- p1_i13 -->
+            <div id="p1_i13" class="shape" style="left: 3.9167cm; top: 7.3632cm; width: 23.0891cm; height: 1.2192cm; z-index: 10; background-color: transparent; border: none; border-radius: 0;">
+                <div class="shape-text" style="font-family: 'Noto Sans JP', 'Yu Gothic', '游ゴシック', sans-serif; font-size: 24pt; color: rgb(51, 51, 51); font-weight: normal; font-style: normal; text-align: left; justify-content: center; align-items: flex-start; flex-direction: column;">
+                クリックによるアニメーション再生
+            </div>
+            </div>
+
+            <!-- p1_i8 -->
+            <div id="p1_i8" class="shape" style="left: 2.0117cm; top: 10.3708cm; width: 1.2700cm; height: 1.2700cm; z-index: 11; background-color: rgba(26, 115, 231, 1); border: none; border-radius: 50%;">
+                
+            </div>
+
+            <!-- p1_i11 -->
+            <div id="p1_i11" class="shape" style="left: 2.4587cm; top: 10.5308cm; width: 0.8738cm; height: 0.9525cm; z-index: 12; background-color: transparent; border: none; border-radius: 0;">
+                <div class="shape-text" style="font-family: 'Noto Sans JP', 'Yu Gothic', '游ゴシック', sans-serif; font-size: 18pt; color: rgb(255, 255, 255); font-weight: 700; font-style: normal; text-align: left; justify-content: center; align-items: flex-start; flex-direction: column;">
+                3
+            </div>
+            </div>
+
+            <!-- p1_i14 -->
+            <div id="p1_i14" class="shape" style="left: 3.9167cm; top: 10.3988cm; width: 5.3967cm; height: 1.2192cm; z-index: 13; background-color: transparent; border: none; border-radius: 0;">
+                <div class="shape-text" style="font-family: 'Noto Sans JP', 'Yu Gothic', '游ゴシック', sans-serif; font-size: 24pt; color: rgb(51, 51, 51); font-weight: normal; font-style: normal; text-align: left; justify-content: center; align-items: flex-start; flex-direction: column;">
+                動画埋め込み
+            </div>
+            </div>
+
+            <!-- p1_i15 -->
+            <div id="p1_i15" class="shape" style="left: 25.9283cm; top: 18.7325cm; width: 7.9375cm; height: 0.3175cm; z-index: 14; background-color: rgba(26, 115, 231, 1); border: none; border-radius: 0;">
+                
+            </div>
+
+            <!-- p1_i16 -->
+            <div id="p1_i16" class="shape" style="left: 1.7000cm; top: 15.6000cm; width: 29.6069cm; height: 1.0259cm; z-index: 15; background-color: transparent; border: none; border-radius: 0;">
+                <div class="shape-text" style="font-family: 'Yu Gothic', '游ゴシック', 'Hiragino Kaku Gothic ProN', 'Meiryo', sans-serif; font-size: 24pt; color: #000000; font-weight: normal; font-style: normal; text-align: left; justify-content: center; align-items: flex-start; flex-direction: column;">
+                こんにちは、早速ですが、SPOKESの新機能について解説します。
+            </div>
+            </div>
+
+            <!-- p1_i17 -->
+            <div id="p1_i17" class="shape" style="left: 1.7000cm; top: 15.0870cm; width: 29.6069cm; height: 2.0518cm; z-index: 16; background-color: transparent; border: none; border-radius: 0;">
+                <div class="shape-text" style="font-family: 'Yu Gothic', '游ゴシック', 'Hiragino Kaku Gothic ProN', 'Meiryo', sans-serif; font-size: 24pt; color: #000000; font-weight: normal; font-style: normal; text-align: left; justify-content: center; align-items: flex-start; flex-direction: column;">
+                最初にご紹介するのは、テキストの自動再生アニメーション機能です。<br>このスライドがそれになります。
+            </div>
+            </div>
+
+            <!-- p1_i21 -->
+            <div id="p1_i21" class="shape" style="left: 1.7000cm; top: 15.6000cm; width: 29.6069cm; height: 1.0259cm; z-index: 17; background-color: transparent; border: none; border-radius: 0;">
+                <div class="shape-text" style="font-family: 'Yu Gothic', '游ゴシック', 'Hiragino Kaku Gothic ProN', 'Meiryo', sans-serif; font-size: 24pt; color: #000000; font-weight: normal; font-style: normal; text-align: left; justify-content: center; align-items: flex-start; flex-direction: column;">
+                つぎは、クリックによるアニメーション再生機能です。
+            </div>
+            </div>
+
+            <!-- p1_i22 -->
+            <div id="p1_i22" class="shape" style="left: 1.7000cm; top: 15.6000cm; width: 29.6069cm; height: 1.0259cm; z-index: 18; background-color: transparent; border: none; border-radius: 0;">
+                <div class="shape-text" style="font-family: 'Yu Gothic', '游ゴシック', 'Hiragino Kaku Gothic ProN', 'Meiryo', sans-serif; font-size: 24pt; color: #000000; font-weight: normal; font-style: normal; text-align: left; justify-content: center; align-items: flex-start; flex-direction: column;">
+                最後は、動画とテキストアニメーションの連携再生です。
+            </div>
+            </div>
+
+            <!-- p1_i23 -->
+            <div id="p1_i23" class="shape clickable" style="left: 22.2868cm; top: 1.1684cm; width: 5.0910cm; height: 1.8542cm; z-index: 19; background-color: transparent; border: none; border-radius: 0;">
+                <div class="shape-text" style="font-family: 'Noto Sans JP', 'Yu Gothic', '游ゴシック', sans-serif; font-size: 14pt; color: rgb(26, 115, 231); font-weight: 700; font-style: normal; text-align: left; justify-content: center; align-items: flex-start; flex-direction: column;">
+                再生スタート
+            </div>
+            </div>
+
+            <!-- p1_i24 次へリンク -->
+            <div id="p1_i24" class="shape clickable" style="left: 27.3778cm; top: 1.1684cm; width: 5.0910cm; height: 1.8542cm; z-index: 20; background-color: transparent; border: none; border-radius: 0;">
+                <a href="slide2.html" style="text-decoration: none; display: block; width: 100%; height: 100%;">
+                    <div class="shape-text" style="font-family: 'Noto Sans JP', 'Yu Gothic', '遊ゴシック', sans-serif; font-size: 14pt; color: rgb(26, 115, 231); font-weight: 700; font-style: normal; text-align: left; justify-content: center; align-items: flex-start; flex-direction: column;">
+                    次へ
+                </div>
+                </a>
+            </div>
+
+        </div>
+    </div>
+
+    <script>
+        // グループ定義
+        const groups = {
+            grp01: ['p1_i6', 'p1_i9', 'p1_i12', 'p1_i17'],
+            grp02: ['p1_i7', 'p1_i10', 'p1_i13', 'p1_i21'],
+            grp03: ['p1_i8', 'p1_i11', 'p1_i14', 'p1_i22']
+        };
+
+        // タイマーID保存用
+        let animationTimer = null;
+        
+        // 音声オブジェクト
+        let currentAudio = null;
+        
+        // 音声ファイルのURL定義
+        const audioFiles = {
+            p1_i16: './wav/p1_i16.wav',
+            p1_i17: './wav/p1_i17.wav',
+            p1_i21: './wav/p1_i21.wav',
+            p1_i22: './wav/p1_i22.wav'
+        };
+
+        // 指定したグループの表示・非表示を切り替える関数
+        function toggleGroup(groupName, show, slideInIds = []) {
+            const groupIds = groups[groupName];
+            if (groupIds) {
+                groupIds.forEach(id => {
+                    const element = document.getElementById(id);
+                    if (element) {
+                        if (show) {
+                            element.classList.remove('hidden');
+                            // slideInIdsに含まれる要素のみスライドインアニメーション
+                            if (slideInIds.includes(id)) {
+                                // アニメーションクラスを一度削除してから追加（再アニメーション用）
+                                element.classList.remove('slide-in');
+                                // 次のフレームでアニメーションクラスを追加
+                                setTimeout(() => {
+                                    element.classList.add('slide-in');
+                                }, 10);
+                            }
+                        } else {
+                            element.classList.add('hidden');
+                            element.classList.remove('slide-in');
+                        }
+                    }
+                });
+            }
+        }
+
+        // すべてのグループを非表示にする関数
+        function hideAllGroups() {
+            Object.keys(groups).forEach(groupName => {
+                toggleGroup(groupName, false);
+            });
+        }
+
+        // 個別要素の表示・非表示を切り替える関数
+        function toggleElement(elementId, show) {
+            const element = document.getElementById(elementId);
+            if (element) {
+                if (show) {
+                    element.classList.remove('hidden');
+                } else {
+                    element.classList.add('hidden');
+                }
+            }
+        }
+        
+        // 音声を再生する関数
+        function playAudio(audioKey, onEndedCallback) {
+            // 既存の音声を停止
+            if (currentAudio) {
+                currentAudio.pause();
+                currentAudio.currentTime = 0;
+            }
+            
+            // 新しい音声を作成
+            currentAudio = new Audio(audioFiles[audioKey]);
+            
+            // 再生終了時のコールバック
+            currentAudio.onended = function() {
+                if (onEndedCallback) {
+                    onEndedCallback();
+                }
+            };
+            
+            // 再生
+            currentAudio.play();
+        }
+        
+        // ４−３）grp03再生
+        function playStep3() {
+            // p1_i21を非表示
+            toggleElement('p1_i21', false);
+            // grp03を表示（p1_i8, p1_i11, p1_i14はスライドイン、p1_i22は通常表示）
+            toggleGroup('grp03', true, ['p1_i8', 'p1_i11', 'p1_i14']);
+            // p1_i22.wavを再生
+            playAudio('p1_i22');
+        }
+        
+        // ４−２）grp02再生
+        function playStep2() {
+            // p1_i17を非表示
+            toggleElement('p1_i17', false);
+            // grp02を表示（p1_i7, p1_i10, p1_i13はスライドイン、p1_i21は通常表示）
+            toggleGroup('grp02', true, ['p1_i7', 'p1_i10', 'p1_i13']);
+            // p1_i21.wavを再生し、終了後に４−３へ
+            playAudio('p1_i21', playStep3);
+        }
+        
+        // ４−１）grp01再生
+        function playStep1() {
+            // p1_i16を非表示
+            toggleElement('p1_i16', false);
+            // grp01を表示（p1_i6, p1_i9, p1_i12はスライドイン、p1_i17は通常表示）
+            toggleGroup('grp01', true, ['p1_i6', 'p1_i9', 'p1_i12']);
+            // p1_i17.wavを再生し、終了後に４−２へ
+            playAudio('p1_i17', playStep2);
+        }
+
+        // ４−０）アニメーションスタート
+        function startAnimation() {
+            // タイマーをクリア(再クリック時のリセット)
+            if (animationTimer) {
+                clearTimeout(animationTimer);
+            }
+            
+            // 既存の音声を停止
+            if (currentAudio) {
+                currentAudio.pause();
+                currentAudio.currentTime = 0;
+            }
+
+            // すべてのグループを一度非表示
+            hideAllGroups();
+            // p1_i16を非表示
+            toggleElement('p1_i16', false);
+            
+            // p1_i16を表示
+            toggleElement('p1_i16', true);
+            // p1_i16.wavを再生し、終了後に４−１へ
+            playAudio('p1_i16', playStep1);
+        }
+
+        // 初期表示:すべてのグループとp1_i16を非表示
+        window.addEventListener('DOMContentLoaded', function() {
+            hideAllGroups();
+            toggleElement('p1_i16', false);
+        });
+
+        // p1_i23 「再生スタート」クリックイベント
+        document.getElementById('p1_i23').addEventListener('click', function() {
+            startAnimation();
+        });
+    </script>
+</body>
+</html>
